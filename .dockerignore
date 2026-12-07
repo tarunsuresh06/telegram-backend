@@ -1,0 +1,10 @@
+**
+!pyproject.toml
+!uv.lock
+!.python-version
+!telegram_backend/
+!telegram_backend/**
+telegram_backend/**/__pycache__/
+telegram_backend/**/*.pyc
+!seed/
+!seed/content.example.json
